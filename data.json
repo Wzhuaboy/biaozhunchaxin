@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-01",
-  "count": 127,
+  "count": 130,
   "items": [
     {
       "sys": "GB",
@@ -31,9 +31,9 @@
       "edition": "2020版",
       "pub": "2020-11-19",
       "impl": "2021-06-01",
-      "rel": "—",
+      "rel": "代替 GB/T 10963.2-2008",
       "next": "—",
-      "url": "https://std.samr.gov.cn/",
+      "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=B4C25880C3561CB3E05397BE0A0A92D0",
       "ver": "已核实",
       "series": "10963",
       "adopt": "修改采用 IEC 60898-2:2016",
@@ -175,6 +175,25 @@
     },
     {
       "sys": "IEC",
+      "no": "IEC 60898-2:2016",
+      "cn": "家用及类似场所用过电流保护断路器 第2部分：用于交流和直流的断路器",
+      "en": "Circuit-breakers for a.c. and d.c. operation",
+      "type": "MCB",
+      "status": "现行",
+      "edition": "Ed 2.0",
+      "pub": "2016-08-17",
+      "impl": "—",
+      "rel": "代替 2000 第1版 + AMD1:2003",
+      "next": "稳定期至 2026",
+      "url": "https://webstore.iec.ch/en/publication/25675",
+      "ver": "已核实",
+      "series": "60898",
+      "adopt": "被 GB/T 10963.2-2020 修改采用；对应 EN 60898-2:2021",
+      "adoptQ": "10963",
+      "vd": "2026-12-01"
+    },
+    {
+      "sys": "IEC",
       "no": "IEC 60947-1:2020",
       "cn": "低压开关设备和控制设备 第1部分：总则",
       "en": "Low-voltage switchgear and controlgear - Part 1: General rules",
@@ -305,6 +324,25 @@
       "adopt": "采纳 IEC 60898-1:2015；对应国标 GB/T 10963.1-2020",
       "adoptQ": "10963",
       "vd": "2026-11-07"
+    },
+    {
+      "sys": "EN",
+      "no": "EN 60898-2:2021",
+      "cn": "家用及类似场所用过电流保护断路器 第2部分：用于交流和直流的断路器",
+      "en": "Circuit-breakers for a.c. and d.c. operation",
+      "type": "MCB",
+      "status": "现行",
+      "edition": "2021版，对应 IEC 60898-2:2016",
+      "pub": "2021-08-27",
+      "impl": "—",
+      "rel": "代替 EN 60898-2:2006；2021-07-13 批准",
+      "next": "dop 2022-07-13；dow 2024-07-13",
+      "url": "https://standards.cencenelec.eu/ords/f?p=CENELEC:110:::::FSP_PROJECT:69204&cs=1B7B765755F10CF4DBC4D00104DF58584",
+      "ver": "已核实",
+      "series": "60898",
+      "adopt": "采纳 IEC 60898-2:2016（修改采用）；对应国标 GB/T 10963.2-2020",
+      "adoptQ": "10963",
+      "vd": "2026-12-01"
     },
     {
       "sys": "EN",
@@ -1824,6 +1862,25 @@
       "series": "60898",
       "adopt": "采纳 EN 60898-1:2019+A1:2024+A11:2024；对应国标 GB/T 10963.1-2020",
       "adoptQ": "60898-1",
+      "vd": "2026-12-01"
+    },
+    {
+      "sys": "DIN EN",
+      "no": "DIN EN 60898-2:2022-06",
+      "cn": "家用及类似场所用过电流保护断路器 第2部分：用于交流和直流的断路器",
+      "en": "Circuit-breakers for a.c. and d.c. operation",
+      "type": "MCB",
+      "status": "现行",
+      "edition": "2022-06版",
+      "pub": "2022-06",
+      "impl": "—",
+      "rel": "VDE 0641-12:2022-06；代替 DIN EN 60898-2:2007-03",
+      "next": "另有 Beiblatt 1:2024-10（与 60898-1:2020-11 合订本）",
+      "url": "https://www.dinmedia.de/en/standard/din-en-60898-2/351059880",
+      "ver": "已核实",
+      "series": "60898",
+      "adopt": "采纳 EN 60898-2:2021；对应国标 GB/T 10963.2-2020",
+      "adoptQ": "60898-2",
       "vd": "2026-12-01"
     },
     {
