@@ -1,6 +1,6 @@
 {
-  "checked": "2026-11-14",
-  "count": 114,
+  "checked": "2026-12-01",
+  "count": 127,
   "items": [
     {
       "sys": "GB",
@@ -13,13 +13,13 @@
       "pub": "2020-11-19",
       "impl": "2021-06-01",
       "rel": "代替 GB/T 10963.1-2005（全部代替）",
-      "next": "修订计划 20260282-T-604，正在征求意见，下达 2026-01-28",
+      "next": "修订计划 20260282-T-604 正在审查，下达 2026-01-28，周期 12 个月，等同采用 IEC 60898-1:2015+AMD1:2019",
       "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=B4C25880C3531CB3E05397BE0A0A92D0",
       "ver": "已核实",
       "series": "10963",
       "adopt": "等同采用 IEC 60898-1:2015",
       "adoptQ": "60898",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "GB",
@@ -38,7 +38,7 @@
       "series": "10963",
       "adopt": "修改采用 IEC 60898-2:2016",
       "adoptQ": "60898-2",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "GB",
@@ -48,16 +48,16 @@
       "type": "MCB",
       "status": "现行",
       "edition": "2025版",
-      "pub": "未核实",
-      "impl": "2026-05-01（据2025年批准发布转载，未在官网详情页单独核实）",
+      "pub": "2025-10-31",
+      "impl": "2026-05-01",
       "rel": "代替 GB/T 10963.3-2016",
       "next": "—",
-      "url": "https://std.samr.gov.cn/",
-      "ver": "未核实",
+      "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=42BA7D06A49FE936E06397BE0A0ACDC9",
+      "ver": "已核实",
       "series": "10963",
-      "adopt": "",
-      "adoptQ": "",
-      "vd": "2026-11-07"
+      "adopt": "等同采用 IEC 60898-3:2022",
+      "adoptQ": "60898-3",
+      "vd": "2026-12-01"
     },
     {
       "sys": "GB",
@@ -76,7 +76,7 @@
       "series": "14048",
       "adopt": "修改采用 IEC 60947-1:2020",
       "adoptQ": "60947-1",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "GB",
@@ -95,7 +95,7 @@
       "series": "14048",
       "adopt": "修改采用 IEC 60947-2:2016+AMD1:2019",
       "adoptQ": "60947-2",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "GB",
@@ -114,7 +114,7 @@
       "series": "16916",
       "adopt": "修改采用 IEC 61008-1:2012",
       "adoptQ": "61008-1",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "GB",
@@ -143,16 +143,16 @@
       "type": "RCCB / RCBO",
       "status": "现行",
       "edition": "2017版",
-      "pub": "未核实",
-      "impl": "未核实",
-      "rel": "与 16916.1 / 16917.1 配套使用，见认证实施细则清单",
-      "next": "—",
-      "url": "https://std.samr.gov.cn/",
-      "ver": "未核实",
+      "pub": "2017-12-29",
+      "impl": "2018-07-01",
+      "rel": "全部代替 GB/T 22794-2008",
+      "next": "与 16916.1 / 16917.1 配套使用，见认证实施细则清单；上次复审 2025-05-30，结论继续有效",
+      "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D8238FD3A7E05397BE0A0AB82A",
+      "ver": "已核实",
       "series": "22794",
-      "adopt": "修改采用 IEC 62423:2009（待官网复核）",
+      "adopt": "等同采用 IEC 62423:2009",
       "adoptQ": "62423",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "IEC",
@@ -209,7 +209,7 @@
       "series": "60947",
       "adopt": "对应 EN IEC 60947-2:2025；国标 GB/T 14048.2-2020 采标的是 2016 版",
       "adoptQ": "60947-2:2025",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "IEC",
@@ -245,9 +245,9 @@
       "url": "https://webstore.iec.ch/en/publication/67980",
       "ver": "已核实",
       "series": "61008",
-      "adopt": "对应 prEN IEC 61008-1:2026（在制，2026-10-16 正式投票）；国标 GB/T 16916.1-2014 采标的是 2012 版",
+      "adopt": "对应 prEN IEC 61008-1:2026（在制，正式投票 2026-10-16 至 2026-12-11）；国标 GB/T 16916.1-2014 采标的是 2012 版",
       "adoptQ": "16916",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "IEC",
@@ -264,9 +264,9 @@
       "url": "https://webstore.iec.ch/en/publication/67981",
       "ver": "已核实",
       "series": "61009",
-      "adopt": "对应 prEN IEC 61009-1:2026（在制，2026-10-16 正式投票）；国标 GB/T 16917.1-2014 采标的是 2012 版",
+      "adopt": "对应 prEN IEC 61009-1:2026（在制，正式投票 2026-10-16 至 2026-12-11）；国标 GB/T 16917.1-2014 采标的是 2012 版",
       "adoptQ": "16917",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "IEC",
@@ -314,16 +314,16 @@
       "type": "总则",
       "status": "现行",
       "edition": "2021版，对应 IEC 60947-1:2020",
-      "pub": "未核实",
+      "pub": "2021-02-19",
       "impl": "—",
       "rel": "对应 IEC 60947-1:2020（Ed 6.0）",
-      "next": "—",
-      "url": "https://standards.cencenelec.eu/",
-      "ver": "未核实",
+      "next": "dop 2021-08-19；dow 2024-02-19；另有 AC:2023-01、AC:2024-05；CENELEC 项目页载将被 prEN IEC 60947-1:2026 代替（草案在制）",
+      "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT:63872&cs=1A38CF90A63DE36FA6D4C3163572E8A37",
+      "ver": "已核实",
       "series": "60947",
       "adopt": "采纳 IEC 60947-1:2020；对应国标 GB/T 14048.1-2023",
       "adoptQ": "14048",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "EN",
@@ -351,17 +351,17 @@
       "en": "RCCBs - Part 1: General rules",
       "type": "RCCB",
       "status": "未核实",
-      "edition": "在制：FprEN 于 2026-10-16 正式投票",
+      "edition": "在制：FprEN 正式投票 2026-10-16 至 2026-12-11",
       "pub": "未核实",
       "impl": "—",
       "rel": "不存在已发布的 EN IEC 61008-1:2024；草案基于 IEC 61008-1:2024，将代替 EN 61008-1:2012 系列 及全部修正案",
-      "next": "征求意见截止 2026-04-17；现行 EN 仍为 61008-1:2012 系列；对应 DIN EN 61008-1:2018-03",
+      "next": "现行 EN 仍为 61008-1:2012 系列；对应 DIN EN 61008-1:2018-03",
       "url": "https://standards.cencenelec.eu/",
       "ver": "已核实",
       "series": "61008",
       "adopt": "采纳 IEC 61008-1:2024（草案在制）；对应国标 GB/T 16916.1-2014（国标采标 2012 版）",
       "adoptQ": "16916",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "EN",
@@ -370,17 +370,17 @@
       "en": "RCBOs - Part 1: General rules",
       "type": "RCBO",
       "status": "未核实",
-      "edition": "在制：FprEN 于 2026-10-16 正式投票",
+      "edition": "在制：FprEN 正式投票 2026-10-16 至 2026-12-11",
       "pub": "未核实",
       "impl": "—",
       "rel": "不存在已发布的 EN IEC 61009-1:2024；草案基于 IEC 61009-1:2024，将代替 EN 61009-1:2012 系列 及全部修正案",
-      "next": "征求意见截止 2026-04-24；现行 EN 仍为 61009-1:2012 系列；对应 DIN EN 61009-1:2023-08",
+      "next": "现行 EN 仍为 61009-1:2012 系列；对应 DIN EN 61009-1:2023-08",
       "url": "https://standards.cencenelec.eu/",
       "ver": "已核实",
       "series": "61009",
       "adopt": "采纳 IEC 61009-1:2024（草案在制）；对应国标 GB/T 16917.1-2014（国标采标 2012 版）",
       "adoptQ": "16917",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "UL",
@@ -507,13 +507,13 @@
       "pub": "2020-11-19",
       "impl": "2021-06-01",
       "rel": "代替 GB/T 5169.5-2008（全部代替）",
-      "next": "—",
+      "next": "上次复审 2026-10-10，结论继续有效",
       "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F0DEBC0ECFC50ABF12F06FCE86BE7678",
       "ver": "已核实",
       "series": "5169",
       "adopt": "等同采用 IEC 60695-11-5:2016",
       "adoptQ": "60695-11-5",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "GB",
@@ -564,13 +564,32 @@
       "pub": "2017-12-29",
       "impl": "2018-07-01",
       "rel": "代替 GB/T 5169.10-2006",
-      "next": "修订计划 20252193-T-604 在研",
+      "next": "GB/T 5169.10-2026 已发布（2026-10-30，实施 2027-05-01），将全部代替本版",
       "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3C203E30EE5B22E9486F2679694EE031",
       "ver": "已核实",
       "series": "5169",
       "adopt": "等同采用 IEC 60695-2-10:2013",
       "adoptQ": "60695-2-10",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
+    },
+    {
+      "sys": "GB",
+      "no": "GB/T 5169.10-2026",
+      "cn": "电工电子产品着火危险试验 第10部分：灼热丝/热丝基本试验方法 灼热丝装置和通用试验方法",
+      "en": "Glow-wire apparatus and common test procedure",
+      "type": "灼热丝试验",
+      "status": "即将实施",
+      "edition": "2026版",
+      "pub": "2026-10-30",
+      "impl": "2027-05-01",
+      "rel": "代替 GB/T 5169.10-2017（全部代替）",
+      "next": "—",
+      "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=5F6AFB193F3C7748E06397BE0A0A0B47",
+      "ver": "已核实",
+      "series": "5169",
+      "adopt": "等同采用 IEC 60695-2-10:2021",
+      "adoptQ": "60695-2-10",
+      "vd": "2026-12-01"
     },
     {
       "sys": "GB",
@@ -583,13 +602,32 @@
       "pub": "2017-12-29",
       "impl": "2018-07-01",
       "rel": "代替 GB/T 5169.11-2006",
-      "next": "修订计划 20252194-T-604 正在批准",
+      "next": "GB/T 5169.11-2026 已发布（2026-10-30，实施 2027-05-01），将全部代替本版",
       "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D82636D3A7E05397BE0A0AB82A",
       "ver": "已核实",
       "series": "5169",
       "adopt": "等同采用 IEC 60695-2-11:2014",
       "adoptQ": "60695-2-11",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
+    },
+    {
+      "sys": "GB",
+      "no": "GB/T 5169.11-2026",
+      "cn": "电工电子产品着火危险试验 第11部分：灼热丝/热丝基本试验方法 成品的灼热丝可燃性试验方法（GWEPT）",
+      "en": "Glow-wire flammability test method for end-products (GWEPT)",
+      "type": "灼热丝试验",
+      "status": "即将实施",
+      "edition": "2026版",
+      "pub": "2026-10-30",
+      "impl": "2027-05-01",
+      "rel": "代替 GB/T 5169.11-2017（全部代替）",
+      "next": "采标 IEC 版本待官网详情页核实",
+      "url": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%205169.11-2026",
+      "ver": "已核实",
+      "series": "5169",
+      "adopt": "有采标，IEC 版本待官网核实",
+      "adoptQ": "",
+      "vd": "2026-12-01"
     },
     {
       "sys": "GB",
@@ -608,7 +646,7 @@
       "series": "5169",
       "adopt": "等同采用 IEC 60695-2-12:2021",
       "adoptQ": "60695-2-12",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "GB",
@@ -637,16 +675,16 @@
       "type": "灼热丝试验",
       "status": "现行",
       "edition": "Ed 4.0",
-      "pub": "2026-05",
+      "pub": "2026-05-08",
       "impl": "—",
       "rel": "代替 2021 第3版",
-      "next": "具体发布日与官网详情页链接待后台复核",
-      "url": "https://webstore.iec.ch/",
+      "next": "—",
+      "url": "https://webstore.iec.ch/en/publication/92434",
       "ver": "已核实",
       "series": "60695-2-10",
-      "adopt": "对应国标 GB/T 5169.10-2017（国标采标 2013 版，非本版）",
+      "adopt": "对应国标 GB/T 5169.10-2026（国标等同采用 IEC 60695-2-10:2021，非本版）",
       "adoptQ": "5169.10",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "IEC",
@@ -656,16 +694,35 @@
       "type": "灼热丝试验",
       "status": "废止",
       "edition": "Ed 3.0",
-      "pub": "2021-10",
+      "pub": "2021-10-28",
       "impl": "—",
       "rel": "被 IEC 60695-2-10:2026 代替",
-      "next": "废止日期未核实（随 2026 版发布）",
-      "url": "https://webstore.iec.ch/",
-      "ver": "未核实",
+      "next": "废止日期 2026-05-08",
+      "url": "https://webstore.iec.ch/en/publication/63551",
+      "ver": "已核实",
       "series": "60695-2-10",
       "adopt": "",
       "adoptQ": "",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
+    },
+    {
+      "sys": "EN",
+      "no": "EN IEC 60695-2-10:2026",
+      "cn": "着火危险试验 第2-10部分：灼热丝/热丝基本试验方法 灼热丝装置和通用试验方法",
+      "en": "Glow-wire apparatus and common test procedure",
+      "type": "灼热丝试验",
+      "status": "现行",
+      "edition": "2026版，对应 IEC 60695-2-10:2026",
+      "pub": "2026-07-03",
+      "impl": "—",
+      "rel": "代替 EN IEC 60695-2-10:2021 及 EN IEC 60695-2-10:2021/AC:2024-01；2026-06-12 批准",
+      "next": "dop 2027-07-31；dow 2029-07-31",
+      "url": "https://standards.cencenelec.eu/ords/f?p=205:32:::::FSP_ORG_ID,FSP_LANG_ID:1258105,25&cs=1F87A0B4B46D841BC72DCB8C3541CDFFE",
+      "ver": "已核实",
+      "series": "60695-2-10",
+      "adopt": "采纳 IEC 60695-2-10:2026；对应国标 GB/T 5169.10-2026",
+      "adoptQ": "5169.10",
+      "vd": "2026-12-01"
     },
     {
       "sys": "IEC",
@@ -675,16 +732,16 @@
       "type": "灼热丝试验",
       "status": "现行",
       "edition": "Ed 3.0",
-      "pub": "2021-10",
+      "pub": "2021-10-28",
       "impl": "—",
       "rel": "代替 2014 第2版",
-      "next": "官网详情页链接待后台复核",
-      "url": "https://webstore.iec.ch/",
-      "ver": "未核实",
+      "next": "稳定期至 2028",
+      "url": "https://webstore.iec.ch/en/publication/63552",
+      "ver": "已核实",
       "series": "60695-2-11",
       "adopt": "对应国标 GB/T 5169.11-2017（国标采标 2014 版，非本版）",
       "adoptQ": "5169.11",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "IEC",
@@ -798,7 +855,7 @@
       "series": "60112",
       "adopt": "对应国标 GB/T 4207-2022（国标采标 2020 版，非本版）",
       "adoptQ": "4207",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "IEC",
@@ -827,16 +884,16 @@
       "type": "CTI·PTI",
       "status": "现行",
       "edition": "2025版，对应 IEC 60112:2025",
-      "pub": "2025-08",
+      "pub": "2025-08-29",
       "impl": "—",
       "rel": "代替 EN IEC 60112:2020；2025-07-28 批准",
-      "next": "dop 2026-08-31；dow 2028-08-31",
-      "url": "https://standards.cencenelec.eu/",
-      "ver": "未核实",
+      "next": "dop 2026-08-31；dow 2028-08-31；另有 corrigendum EN IEC 60112:2025/AC:2026-04（2026-04-03）",
+      "url": "https://standards.cencenelec.eu/ords/f?p=205:32:::::FSP_ORG_ID,FSP_LANG_ID:1258645,25&cs=19A9404DD1A21FCFF1975B66754E8AF0D",
+      "ver": "已核实",
       "series": "60112",
       "adopt": "采纳 IEC 60112:2025；对应国标 GB/T 4207-2022",
       "adoptQ": "4207",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "GB",
@@ -855,7 +912,7 @@
       "series": "10125",
       "adopt": "修改采用 ISO 9227:2017",
       "adoptQ": "9227",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "GB",
@@ -893,7 +950,7 @@
       "series": "2423",
       "adopt": "等同采用 IEC 60068-2-11:2021",
       "adoptQ": "60068-2-11",
-      "vd": "2026-11-07"
+      "vd": "2026-12-01"
     },
     {
       "sys": "GB",
@@ -1021,9 +1078,9 @@
       "impl": "—",
       "rel": "代替 2003 第2版",
       "next": "—",
-      "url": "https://webstore.iec.ch/",
+      "url": "https://webstore.iec.ch/en/publication/2935",
       "ver": "已核实",
-      "vd": "2026-11-08",
+      "vd": "2026-12-01",
       "series": "60695-10-2",
       "adopt": "被 GB/T 5169.21-2017 等同采用；对应 EN 60695-10-2:2014",
       "adoptQ": "5169.21"
@@ -1077,10 +1134,10 @@
       "pub": "2008-12-30",
       "impl": "2009-10-01",
       "rel": "代替 GB/T 2423.1-2001",
-      "next": "修订计划 20263922-T-469 在研",
+      "next": "修订计划 20263922-T-469 正在起草，下达 2026-07-30，周期 10 个月，等同采用 IEC 60068-2-1:2025",
       "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4B30041DEFB4D9283C1DC9592735F67E",
       "ver": "已核实",
-      "vd": "2026-11-08",
+      "vd": "2026-12-01",
       "series": "2423",
       "adopt": "等同采用 IEC 60068-2-1:2007",
       "adoptQ": "60068-2-1"
@@ -1096,10 +1153,10 @@
       "pub": "2008-12-30",
       "impl": "2009-10-01",
       "rel": "代替 GB/T 2423.2-2001（全部代替）",
-      "next": "修订计划在研（编号待核）",
+      "next": "修订计划 20263931-T-469 正在起草，下达 2026-07-30，周期 10 个月，等同采用 IEC 60068-2-2:2025",
       "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D76114D3A7E05397BE0A0AB82A",
       "ver": "已核实",
-      "vd": "2026-11-08",
+      "vd": "2026-12-01",
       "series": "2423",
       "adopt": "等同采用 IEC 60068-2-2:2007",
       "adoptQ": "60068-2-2"
@@ -1118,7 +1175,7 @@
       "next": "—",
       "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=715A6E0D44ECD632C8D714C4F29AB6BF",
       "ver": "已核实",
-      "vd": "2026-11-08",
+      "vd": "2026-12-01",
       "series": "2423",
       "adopt": "等同采用 IEC 60068-2-78:2012（所采 IEC 2012 版已废止，被 2025 版代替）",
       "adoptQ": "60068-2-78"
@@ -1156,7 +1213,7 @@
       "next": "—",
       "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4AA7BECD77360FAC973AD160FD175E27",
       "ver": "已核实",
-      "vd": "2026-11-08",
+      "vd": "2026-12-01",
       "series": "2423",
       "adopt": "等同采用 IEC 60068-2-30:2005（所采 IEC 2005 版已废止，被 2025 版代替）",
       "adoptQ": "60068-2-30"
@@ -1207,13 +1264,13 @@
       "type": "冲击试验",
       "status": "废止",
       "edition": "1995版",
-      "pub": "未核实",
-      "impl": "未核实",
+      "pub": "1995-08-29",
+      "impl": "1996-08-01",
       "rel": "被 GB/T 2423.5-2019 全部代替",
       "next": "废止日期 2019-12-01",
       "url": "https://std.samr.gov.cn/",
-      "ver": "未核实",
-      "vd": "2026-11-08",
+      "ver": "已核实",
+      "vd": "2026-12-01",
       "series": "2423",
       "adopt": "",
       "adoptQ": ""
@@ -1302,15 +1359,15 @@
       "type": "振动试验",
       "status": "废止",
       "edition": "2008版",
-      "pub": "未核实",
-      "impl": "未核实",
+      "pub": "2008-03-24",
+      "impl": "2008-10-01",
       "rel": "被 GB/T 2423.10-2019 全部代替",
-      "next": "废止日期未核实（随 2019 版实施）",
-      "url": "https://std.samr.gov.cn/",
-      "ver": "未核实",
-      "vd": "2026-11-08",
+      "next": "废止日期 2020-01-01",
+      "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D76EC7D3A7E05397BE0A0AB82A",
+      "ver": "已核实",
+      "vd": "2026-12-01",
       "series": "2423",
-      "adopt": "",
+      "adopt": "等同采用 IEC 60068-2-6:1995",
       "adoptQ": ""
     },
     {
@@ -1324,10 +1381,10 @@
       "pub": "2012-12-31",
       "impl": "2013-06-01",
       "rel": "代替 GB/T 2423.22-2002 和 GB/T 2424.13-2002（全部代替）",
-      "next": "修订计划在研（编号待核）",
+      "next": "修订计划 20253281-T-469 正在批准，下达 2025-08-06，周期 12 个月，等同采用 IEC 60068-2-14:2023",
       "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=594F3D5E92C435D89F0F2444970C8E26",
       "ver": "已核实",
-      "vd": "2026-11-08",
+      "vd": "2026-12-01",
       "series": "2423",
       "adopt": "等同采用 IEC 60068-2-14:2009（所采 IEC 2009 版已废止，被 2023 版代替）",
       "adoptQ": "60068-2-14"
@@ -1350,6 +1407,44 @@
       "series": "2423",
       "adopt": "",
       "adoptQ": ""
+    },
+    {
+      "sys": "GB",
+      "no": "GB/T 2423.56-2023",
+      "cn": "环境试验 第2部分：试验方法 试验Fh：宽带随机振动和导则",
+      "en": "Environmental testing—Part 2: Test methods—Test Fh: Vibration, broadband random and guidance",
+      "type": "振动试验",
+      "status": "现行",
+      "edition": "2023版",
+      "pub": "2023-09-07",
+      "impl": "2024-04-01",
+      "rel": "代替 GB/T 2423.56-2018（全部代替）",
+      "next": "—",
+      "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=053404E3EF468F91E06397BE0A0A9209",
+      "ver": "已核实",
+      "series": "2423",
+      "adopt": "等同采用 IEC 60068-2-64:2019",
+      "adoptQ": "60068-2-64",
+      "vd": "2026-12-01"
+    },
+    {
+      "sys": "GB",
+      "no": "GB/T 2423.63-2019",
+      "cn": "环境试验 第2部分：试验方法 试验：温度（低温、高温）/低气压/振动（混合模式）综合",
+      "en": "Environmental testing - Part 2: Test methods - Test: Combined temperature (cold, dry heat) / low air pressure / vibration (mixed mode)",
+      "type": "综合试验",
+      "status": "现行",
+      "edition": "2019版",
+      "pub": "2019-05-10",
+      "impl": "2019-12-01",
+      "rel": "—",
+      "next": "上次复审 2025-05-30，结论继续有效",
+      "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=RLJu3BzDef4%3D&mode=p",
+      "ver": "已核实",
+      "series": "2423",
+      "adopt": "",
+      "adoptQ": "",
+      "vd": "2026-12-01"
     },
     {
       "sys": "IEC",
@@ -1382,9 +1477,9 @@
       "impl": "—",
       "rel": "代替 2007 第6版",
       "next": "—",
-      "url": "https://webstore.iec.ch/",
+      "url": "https://webstore.iec.ch/en/publication/82354",
       "ver": "已核实",
-      "vd": "2026-11-08",
+      "vd": "2026-12-01",
       "series": "60068-2-1",
       "adopt": "对应 GB/T 2423.1-2008（国标采标 2007 版，非本版）",
       "adoptQ": "2423.1"
@@ -1422,7 +1517,7 @@
       "next": "稳定期至 2031",
       "url": "https://webstore.iec.ch/en/publication/82355",
       "ver": "已核实",
-      "vd": "2026-11-08",
+      "vd": "2026-12-01",
       "series": "60068-2-2",
       "adopt": "对应 GB/T 2423.2-2008（国标采标 2007 版，非本版）",
       "adoptQ": "2423.2"
@@ -1439,9 +1534,9 @@
       "impl": "—",
       "rel": "被 IEC 60068-2-78:2025 代替",
       "next": "废止日期 2025-08-06",
-      "url": "https://webstore.iec.ch/publication/560",
+      "url": "https://webstore.iec.ch/en/publication/560",
       "ver": "已核实",
-      "vd": "2026-11-08",
+      "vd": "2026-12-01",
       "series": "60068-2-78",
       "adopt": "被 GB/T 2423.3-2016 等同采用",
       "adoptQ": "2423.3"
@@ -1460,7 +1555,7 @@
       "next": "稳定期至 2031",
       "url": "https://webstore.iec.ch/en/publication/82357",
       "ver": "已核实",
-      "vd": "2026-11-08",
+      "vd": "2026-12-01",
       "series": "60068-2-78",
       "adopt": "对应 GB/T 2423.3-2016（国标采标 2012 版，非本版）",
       "adoptQ": "2423.3"
@@ -1498,7 +1593,7 @@
       "next": "稳定期至 2031",
       "url": "https://webstore.iec.ch/en/publication/82356",
       "ver": "已核实",
-      "vd": "2026-11-08",
+      "vd": "2026-12-01",
       "series": "60068-2-30",
       "adopt": "对应 GB/T 2423.4-2008（国标采标 2005 版，非本版）",
       "adoptQ": "2423.4"
@@ -1612,10 +1707,105 @@
       "next": "稳定期至 2027",
       "url": "https://webstore.iec.ch/en/publication/87380/",
       "ver": "已核实",
-      "vd": "2026-11-08",
+      "vd": "2026-12-01",
       "series": "60068-2-14",
       "adopt": "对应 GB/T 2423.22-2012（国标采标 2009 版，非本版）",
       "adoptQ": "2423.22"
+    },
+    {
+      "sys": "EN",
+      "no": "EN IEC 60068-2-1:2025",
+      "cn": "环境试验 第2-1部分：试验 试验A：低温",
+      "en": "Environmental testing - Part 2-1: Tests - Test A: Cold",
+      "type": "低温试验",
+      "status": "现行",
+      "edition": "2025版，对应 IEC 60068-2-1:2025",
+      "pub": "2025-11-07",
+      "impl": "—",
+      "rel": "代替 EN 60068-2-1:2007；2025-10-28 批准",
+      "next": "dop 2026-11-30；dow 2028-11-30",
+      "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_ORG_ID,FSP_PROJECT,FSP_LANG_ID:1258367,77564,25&cs=1F234EB414E533FF41E3317A2B07CEED6",
+      "ver": "已核实",
+      "series": "60068-2-1",
+      "adopt": "采纳 IEC 60068-2-1:2025；对应国标 GB/T 2423.1-2008",
+      "adoptQ": "2423.1",
+      "vd": "2026-12-01"
+    },
+    {
+      "sys": "EN",
+      "no": "EN IEC 60068-2-2:2025",
+      "cn": "环境试验 第2-2部分：试验 试验B：干热",
+      "en": "Environmental testing - Part 2-2: Tests - Test B: Dry heat",
+      "type": "高温试验",
+      "status": "现行",
+      "edition": "2025版，对应 IEC 60068-2-2:2025",
+      "pub": "2025-11-07",
+      "impl": "—",
+      "rel": "代替 EN 60068-2-2:2007；2025-10-28 批准",
+      "next": "dop 2026-11-30；dow 2028-11-30",
+      "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT:77565&cs=1DFA7ED5C8862C211978B8583330D5913",
+      "ver": "已核实",
+      "series": "60068-2-2",
+      "adopt": "采纳 IEC 60068-2-2:2025；对应国标 GB/T 2423.2-2008",
+      "adoptQ": "2423.2",
+      "vd": "2026-12-01"
+    },
+    {
+      "sys": "EN",
+      "no": "EN IEC 60068-2-78:2025",
+      "cn": "环境试验 第2-78部分：试验 试验Cab：恒定湿热",
+      "en": "Environmental testing - Part 2-78: Tests - Test Cab: Damp heat, steady state",
+      "type": "恒定湿热试验",
+      "status": "现行",
+      "edition": "2025版，对应 IEC 60068-2-78:2025",
+      "pub": "2025-10-10",
+      "impl": "—",
+      "rel": "代替 EN 60068-2-78:2013；2025-09-10 批准",
+      "next": "dop 2026-10-31；dow 2028-10-31",
+      "url": "https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT:77567&cs=171D3B6E0ECEDC6A1D08057372D23C31C",
+      "ver": "已核实",
+      "series": "60068-2-78",
+      "adopt": "采纳 IEC 60068-2-78:2025；对应国标 GB/T 2423.3-2016",
+      "adoptQ": "2423.3",
+      "vd": "2026-12-01"
+    },
+    {
+      "sys": "EN",
+      "no": "EN IEC 60068-2-30:2025",
+      "cn": "环境试验 第2-30部分：试验 试验Db：交变湿热（12h＋12h循环）",
+      "en": "Environmental testing - Part 2-30: Tests - Test Db: Damp heat, cyclic (12 h + 12 h cycle)",
+      "type": "交变湿热试验",
+      "status": "现行",
+      "edition": "2025版，对应 IEC 60068-2-30:2025",
+      "pub": "2025-10-10",
+      "impl": "—",
+      "rel": "代替 EN 60068-2-30:2005；2025-09-11 批准",
+      "next": "dop 2026-10-31；dow 2028-10-31",
+      "url": "https://standards.cencenelec.eu/ords/f?p=CEN:110:::::FSP_PROJECT:77566&cs=19F8E6F38BF0F10B4DB23A2B6E8B8991F",
+      "ver": "已核实",
+      "series": "60068-2-30",
+      "adopt": "采纳 IEC 60068-2-30:2025；对应国标 GB/T 2423.4-2008",
+      "adoptQ": "2423.4",
+      "vd": "2026-12-01"
+    },
+    {
+      "sys": "EN",
+      "no": "EN IEC 60068-2-14:2023",
+      "cn": "环境试验 第2-14部分：试验 试验N：温度变化",
+      "en": "Environmental testing - Part 2-14: Tests - Test N: Change of temperature",
+      "type": "温度变化试验",
+      "status": "现行",
+      "edition": "2023版，对应 IEC 60068-2-14:2023",
+      "pub": "2023-09-15",
+      "impl": "—",
+      "rel": "代替 EN 60068-2-14:2009；2023-08-31 批准",
+      "next": "dop 2024-05-31；dow 2026-08-31",
+      "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT:74989&cs=11092051EDC23A12A28361FE0FB5CDF1B",
+      "ver": "已核实",
+      "series": "60068-2-14",
+      "adopt": "采纳 IEC 60068-2-14:2023；对应国标 GB/T 2423.22-2012",
+      "adoptQ": "2423.22",
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -1634,7 +1824,7 @@
       "series": "60898",
       "adopt": "采纳 EN 60898-1:2019+A1:2024+A11:2024；对应国标 GB/T 10963.1-2020",
       "adoptQ": "60898-1",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -1666,13 +1856,13 @@
       "pub": "2020-11",
       "impl": "—",
       "rel": "对应 IEC 60947-2:2016+AMD1:2019、EN 60947-2:2017+A1:2020",
-      "next": "EN IEC 60947-2:2025 已发布（dop 2026-02-28），DIN EN 新版截至 2026-11-14 未见，2026-12-01 复核时重查",
+      "next": "EN IEC 60947-2:2025 已发布（dop 2026-02-28），DIN EN 新版截至 2026-12-01 未见",
       "url": "https://www.dinmedia.de/",
       "ver": "已核实",
       "series": "60947",
       "adopt": "采纳 EN 60947-2:2017+A1:2020；对应国标 GB/T 14048.2-2020（国标采标 2016 版）",
       "adoptQ": "60947-2",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -1685,13 +1875,13 @@
       "pub": "2018-03",
       "impl": "—",
       "rel": "对应 EN 61008-1:2012+A1:2014+A2:2014+A11:2015+A12:2017、IEC 61008-1:2010 mod",
-      "next": "prEN IEC 61008-1:2026 在制（FprEN 2026-10-16 正式投票），DIN EN 新版未出",
+      "next": "prEN IEC 61008-1:2026 在制（FprEN 正式投票 2026-10-16 至 2026-12-11），DIN EN 新版未出",
       "url": "https://www.dinmedia.de/",
       "ver": "已核实",
       "series": "61008",
       "adopt": "采纳 EN 61008-1:2012 系列；对应国标 GB/T 16916.1-2014",
       "adoptQ": "61008-1",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -1704,13 +1894,13 @@
       "pub": "2023-08",
       "impl": "—",
       "rel": "对应 EN 61009-1:2012+A1:2014+A2:2014+A11:2015+A12:2016+A13:2021、IEC 61009-1:2010 mod",
-      "next": "prEN IEC 61009-1:2026 在制（FprEN 2026-10-16 正式投票），DIN EN 新版未出；Berichtigung 1:2024-05",
+      "next": "prEN IEC 61009-1:2026 在制（FprEN 正式投票 2026-10-16 至 2026-12-11），DIN EN 新版未出；Berichtigung 1:2024-05",
       "url": "https://www.dinmedia.de/",
       "ver": "已核实",
       "series": "61009",
       "adopt": "采纳 EN 61009-1:2012 系列；对应国标 GB/T 16917.1-2014",
       "adoptQ": "61009-1",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -1723,13 +1913,13 @@
       "pub": "2026-03",
       "impl": "—",
       "rel": "VDE 0303-11:2026-03；代替 DIN EN IEC 60112:2022-11",
-      "next": "有 Berichtigung 在出（可能采纳 EN IEC 60112:2025/AC:2026-05）",
+      "next": "EN IEC 60112:2025/AC:2026-04 已发布（2026-04-03），DIN EN 勘误待核",
       "url": "https://www.dinmedia.de/en/standard/din-en-iec-60112/396102951",
       "ver": "已核实",
       "series": "60112",
       "adopt": "采纳 EN IEC 60112:2025；对应国标 GB/T 4207-2022（国标采标 2020 版）",
       "adoptQ": "60112",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -1767,7 +1957,7 @@
       "series": "62606",
       "adopt": "采纳 EN 62606:2013；对应 IEC 62606:2013+AMD1:2017+AMD2:2022",
       "adoptQ": "62606",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -1799,13 +1989,13 @@
       "pub": "2023-10",
       "impl": "—",
       "rel": "VDE 0471-2-10:2023-10；已被 Berichtigung 1:2024-07 更正",
-      "next": "EN IEC 60695-2-10:2026 已发布（CENELEC 2026-06-12 批准，dop 2027-07-31），DIN EN 新版截至 2026-11-14 未见，2026-12-01 复核时重查",
+      "next": "EN IEC 60695-2-10:2026 已发布 2026-07-03（dop 2027-07-31，dow 2029-07-31），DIN EN 新版截至 2026-12-01 未见",
       "url": "https://www.dinmedia.de/",
       "ver": "已核实",
       "series": "60695-2-10",
       "adopt": "采纳 EN IEC 60695-2-10:2021；对应国标 GB/T 5169.10-2017（国标采标 2013 版）",
       "adoptQ": "60695-2-10",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -1824,7 +2014,7 @@
       "series": "60695-2-11",
       "adopt": "采纳 EN IEC 60695-2-11:2021；对应国标 GB/T 5169.11-2017（国标采标 2014 版）",
       "adoptQ": "60695-2-11",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -1843,7 +2033,7 @@
       "series": "60695-2-12",
       "adopt": "采纳 EN IEC 60695-2-12:2021；对应国标 GB/T 5169.12-2024",
       "adoptQ": "60695-2-12",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -1862,7 +2052,7 @@
       "series": "60695-2-13",
       "adopt": "采纳 EN IEC 60695-2-13:2021；对应国标 GB/T 5169.13-2024",
       "adoptQ": "60695-2-13",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -1870,18 +2060,37 @@
       "cn": "环境试验 第2-1部分：试验 试验A：低温",
       "en": "Environmental testing - Part 2-1: Tests - Test A: Cold",
       "type": "低温试验",
-      "status": "现行",
+      "status": "废止",
       "edition": "2008-01版",
       "pub": "2008-01",
       "impl": "—",
-      "rel": "VDE 0468-2-1:2008-01；德文版 EN 60068-2-1:2007",
-      "next": "EN IEC 60068-2-1:2025 已发布，DIN EN 新版截至 2026-11-14 未见，2026-12-01 复核时重查",
+      "rel": "VDE 0468-2-1:2008-01；德文版 EN 60068-2-1:2007；被 DIN EN IEC 60068-2-1:2026-08 代替",
+      "next": "废止日期未核实；EN IEC 60068-2-1:2025 已发布，DIN EN 新版 2026-08 已出",
       "url": "https://www.din.de/",
       "ver": "已核实",
       "series": "60068-2-1",
       "adopt": "采纳 EN 60068-2-1:2007；对应国标 GB/T 2423.1-2008",
       "adoptQ": "60068-2-1",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
+    },
+    {
+      "sys": "DIN EN",
+      "no": "DIN EN IEC 60068-2-1:2026-08",
+      "cn": "环境试验 第2-1部分：试验 试验A：低温",
+      "en": "Environmental testing - Part 2-1: Tests - Test A: Cold",
+      "type": "低温试验",
+      "status": "现行",
+      "edition": "2026-08版",
+      "pub": "2026-08",
+      "impl": "—",
+      "rel": "代替 DIN EN 60068-2-1:2008-01",
+      "next": "—",
+      "url": "https://www.dinmedia.de/en/standard/din-en-iec-60068-2-1/400260075",
+      "ver": "已核实",
+      "series": "60068-2-1",
+      "adopt": "采纳 EN IEC 60068-2-1:2025；对应国标 GB/T 2423.1-2008",
+      "adoptQ": "60068-2-1",
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -1889,18 +2098,37 @@
       "cn": "环境试验 第2-2部分：试验 试验B：干热",
       "en": "Environmental testing - Part 2-2: Tests - Test B: Dry heat",
       "type": "高温试验",
-      "status": "现行",
+      "status": "废止",
       "edition": "2008-05版",
       "pub": "2008-05",
       "impl": "—",
-      "rel": "VDE 0468-2-2:2008-05；德文版 EN 60068-2-2:2007",
-      "next": "EN IEC 60068-2-2:2025 已发布，DIN EN 新版截至 2026-11-14 未见，2026-12-01 复核时重查；DIN Media 产品页未直取",
+      "rel": "VDE 0468-2-2:2008-05；德文版 EN 60068-2-2:2007；被 DIN EN IEC 60068-2-2:2026-08 代替",
+      "next": "废止日期未核实；EN IEC 60068-2-2:2025 已发布，DIN EN 新版 2026-08 已出",
       "url": "https://www.dinmedia.de/",
       "ver": "已核实",
       "series": "60068-2-2",
       "adopt": "采纳 EN 60068-2-2:2007；对应国标 GB/T 2423.2-2008",
       "adoptQ": "60068-2-2",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
+    },
+    {
+      "sys": "DIN EN",
+      "no": "DIN EN IEC 60068-2-2:2026-08",
+      "cn": "环境试验 第2-2部分：试验 试验B：干热",
+      "en": "Environmental testing - Part 2-2: Tests - Test B: Dry heat",
+      "type": "高温试验",
+      "status": "现行",
+      "edition": "2026-08版",
+      "pub": "2026-08",
+      "impl": "—",
+      "rel": "代替 DIN EN 60068-2-2:2008-05",
+      "next": "—",
+      "url": "https://www.dinmedia.de/en/standard/din-en-iec-60068-2-2/400260571",
+      "ver": "已核实",
+      "series": "60068-2-2",
+      "adopt": "采纳 EN IEC 60068-2-2:2025；对应国标 GB/T 2423.2-2008",
+      "adoptQ": "60068-2-2",
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -1919,7 +2147,7 @@
       "series": "60068-2-78",
       "adopt": "采纳 EN IEC 60068-2-78:2025；对应国标 GB/T 2423.3-2016（国标采标 2012 版）",
       "adoptQ": "60068-2-78",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -1927,18 +2155,37 @@
       "cn": "环境试验 第2-30部分：试验 试验Db：交变湿热（12h＋12h循环）",
       "en": "Environmental testing - Part 2-30: Tests - Test Db: Damp heat, cyclic (12 h + 12 h cycle)",
       "type": "交变湿热试验",
-      "status": "现行",
+      "status": "废止",
       "edition": "2006-06版",
       "pub": "2006-06",
       "impl": "—",
-      "rel": "德文版 EN 60068-2-30:2005",
-      "next": "EN IEC 60068-2-30:2025 已发布，DIN EN 新版截至 2026-11-14 未见 DIN Media 条目，2026-12-01 复核时重查",
+      "rel": "德文版 EN 60068-2-30:2005；被 DIN EN IEC 60068-2-30:2026-06 代替",
+      "next": "废止日期未核实；EN IEC 60068-2-30:2025 已发布，DIN EN 新版 2026-06 已出",
       "url": "https://www.dinmedia.de/",
       "ver": "已核实",
       "series": "60068-2-30",
       "adopt": "采纳 EN 60068-2-30:2005；对应国标 GB/T 2423.4-2008（国标采标 2005 版）",
       "adoptQ": "60068-2-30",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
+    },
+    {
+      "sys": "DIN EN",
+      "no": "DIN EN IEC 60068-2-30:2026-06",
+      "cn": "环境试验 第2-30部分：试验 试验Db：交变湿热（12h＋12h循环）",
+      "en": "Environmental testing - Part 2-30: Tests - Test Db: Damp heat, cyclic (12 h + 12 h cycle)",
+      "type": "交变湿热试验",
+      "status": "现行",
+      "edition": "2026-06版",
+      "pub": "2026-06",
+      "impl": "—",
+      "rel": "代替 DIN EN 60068-2-30:2006-06",
+      "next": "—",
+      "url": "https://www.dinmedia.de/en/standard/din-en-iec-60068-2-30/399108894",
+      "ver": "已核实",
+      "series": "60068-2-30",
+      "adopt": "采纳 EN IEC 60068-2-30:2025；对应国标 GB/T 2423.4-2008",
+      "adoptQ": "60068-2-30",
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -1951,13 +2198,13 @@
       "pub": "2010-02",
       "impl": "—",
       "rel": "VDE 0468-2-27:2010-02",
-      "next": "DIN Media 产品页未直取，号+年份为多方引用一致，待补直接确认",
-      "url": "https://www.dinmedia.de/",
-      "ver": "未核实",
+      "next": "—",
+      "url": "https://www.dinmedia.de/en/standard/din-en-60068-2-27/122336084",
+      "ver": "已核实",
       "series": "60068-2-27",
       "adopt": "采纳 EN 60068-2-27:2009；对应国标 GB/T 2423.5-2019",
       "adoptQ": "60068-2-27",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -1976,7 +2223,7 @@
       "series": "60068-2-31",
       "adopt": "采纳 EN 60068-2-31:2008；对应国标 GB/T 2423.7-2018",
       "adoptQ": "60068-2-31",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -1989,13 +2236,13 @@
       "pub": "2008-10",
       "impl": "—",
       "rel": "VDE 0468-2-6:2008-10",
-      "next": "DIN Media 产品页未直取，号+年份为多方引用一致，待补直接确认",
-      "url": "https://www.dinmedia.de/",
-      "ver": "未核实",
+      "next": "—",
+      "url": "https://www.dinmedia.de/en/standard/din-en-60068-2-6/110378928",
+      "ver": "已核实",
       "series": "60068-2-6",
       "adopt": "采纳 EN 60068-2-6:2008；对应国标 GB/T 2423.10-2019",
       "adoptQ": "60068-2-6",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -2014,7 +2261,7 @@
       "series": "60068-2-14",
       "adopt": "采纳 EN IEC 60068-2-14:2023；对应国标 GB/T 2423.22-2012（国标采标 2009 版）",
       "adoptQ": "60068-2-14",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -2033,7 +2280,7 @@
       "series": "60068-2-11",
       "adopt": "采纳 EN IEC 60068-2-11:2021；对应国标 GB/T 2423.17-2024",
       "adoptQ": "60068-2-11",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -2052,7 +2299,7 @@
       "series": "60068-2-52",
       "adopt": "采纳 EN IEC 60068-2-52:2018；对应国标 GB/T 2423.18-2021",
       "adoptQ": "60068-2-52",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "DIN EN",
@@ -2123,12 +2370,12 @@
       "impl": "2027-04-01",
       "rel": "代替 GB/T 2423.62-2018",
       "next": "2026年第43号公告；采标 IEC 60068-2-86:2024 待官网核实",
-      "url": "https://std.sacinfo.org.cn/gnoc/queryInfo?id=97F1A262B6F0884B5FBA52BD88D6F450",
-      "ver": "未核实",
+      "url": "https://std.samr.gov.cn/",
+      "ver": "已核实",
       "series": "2423",
       "adopt": "",
       "adoptQ": "",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "GB",
@@ -2141,13 +2388,13 @@
       "pub": "2026-07-02",
       "impl": "2027-02-01",
       "rel": "新制定，无代替标准（2026年第30号公告代替标准号栏为空）",
-      "next": "2026年第30号公告；采标关系待官网核实",
+      "next": "2026年第30号公告；无采标（自主制定）",
       "url": "https://std.samr.gov.cn/",
-      "ver": "未核实",
+      "ver": "已核实",
       "series": "2423",
       "adopt": "",
       "adoptQ": "",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     },
     {
       "sys": "GB",
@@ -2160,13 +2407,13 @@
       "pub": "2026-07-02",
       "impl": "2027-02-01",
       "rel": "新制定，无代替标准（2026年第30号公告代替标准号栏为空）",
-      "next": "2026年第30号公告；采标关系待官网核实",
+      "next": "2026年第30号公告；无采标（自主制定）",
       "url": "https://std.samr.gov.cn/",
-      "ver": "未核实",
+      "ver": "已核实",
       "series": "2423",
       "adopt": "",
       "adoptQ": "",
-      "vd": "2026-11-14"
+      "vd": "2026-12-01"
     }
   ]
 }
